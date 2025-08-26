@@ -1,4 +1,4 @@
-export const API_KEY = "AIzaSyBKbFp1Vf0sUln7At3z9bN_QUj9KT0z914";
+export const API_KEY = "";
 
 export const value_converter = (value) => {
   if (value >= 1000000) {
